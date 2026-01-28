@@ -22,4 +22,6 @@ Host github.com
     IdentityFile ~/.ssh/github-private-key
 ```
 
+Format for remote SSH: `git@github.com:user/repo.git`
 
+E.g. `git@github.com:init-zhang/ssh-snippets.git`
